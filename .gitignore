@@ -1,32 +1,25 @@
-# Prerequisites
-*.d
-
-# Compiled Object files
-*.slo
-*.lo
+# Compiled Executables
+*.exe
+*.dll
 *.o
 *.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
 *.a
 *.lib
 
-# Executables
-*.exe
-*.out
-*.app
+# Debug & Build Files
+*.pdb
+*.ilk
+*.log
+
+# Temporary Files
+*.tmp
+*.temp
+TaskTempurary.psxv
+RendererInitializationTestTemporaryFiles/
+
+# Visual Studio Code
+.vscode/*.log
+
+# Operating System Files
+Thumbs.db
+.DS_Store
