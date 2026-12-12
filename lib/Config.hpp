@@ -6,7 +6,7 @@
 #include <filesystem>
 #include <string>
 
-#include <PSRenderer_API.h>
+#include "src/loader.hpp"
 
 namespace PS::CONFIG
 {

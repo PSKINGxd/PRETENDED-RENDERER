@@ -12,10 +12,10 @@
 void FuncMouseEvents(GLFWwindow* window, int button, int action, int mods);
 
 GLFWwindow* window;
-std::string WinName = PS::WINDOW::NAME;
-int WIDTH = PS::WINDOW::WIDTH;
-int HEIGHT = PS::WINDOW::HEIGHT;
-const char* iconPath = PS::WINDOW::ICONPATH;
+std::string& WinName = PS::WINDOW::NAME;
+int& WIDTH = PS::WINDOW::WIDTH;
+int& HEIGHT = PS::WINDOW::HEIGHT;
+const char*& iconPath = PS::WINDOW::ICONPATH;
 
 namespace PS{
     class INIT : public PSInit{
