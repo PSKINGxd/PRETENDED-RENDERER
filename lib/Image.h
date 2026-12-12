@@ -136,13 +136,11 @@ public:
             GL_STATIC_DRAW
         );
 
-        glVertexAttribPointer(0, 2, GL_FLOAT, GL_FALSE,
-                              4 * sizeof(float), (void*)0);
+        glVertexAttribPointer(0, 2, GL_FLOAT, GL_FALSE, 4 * sizeof(float), (void*)0);
 
         glEnableVertexAttribArray(0);
 
-        glVertexAttribPointer(1, 2, GL_FLOAT, GL_FALSE,
-                              4 * sizeof(float), (void*)(2 * sizeof(float)));
+        glVertexAttribPointer(1, 2, GL_FLOAT, GL_FALSE, 4 * sizeof(float), (void*)(2 * sizeof(float)));
 
         glEnableVertexAttribArray(1);
 
@@ -178,17 +176,7 @@ public:
         glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_CLAMP_TO_EDGE);
         glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE);
 
-        glTexImage2D(
-            GL_TEXTURE_2D,
-            0,
-            GL_RGBA,
-            imgW,
-            imgH,
-            0,
-            GL_RGBA,
-            GL_UNSIGNED_BYTE,
-            pixels
-        );
+        glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA, imgW, imgH, 0, GL_RGBA, GL_UNSIGNED_BYTE, pixels);
 
         stbi_image_free(pixels);
 
@@ -201,28 +189,16 @@ public:
 
         glUseProgram(shader);
 
-        glUniform2f(
-            glGetUniformLocation(shader, "resolution"),
-            (float)screenW, (float)screenH
-        );
+        glUniform2f(glGetUniformLocation(shader, "resolution"), (float)screenW, (float)screenH);
 
-        glUniform2f(
-            glGetUniformLocation(shader, "position"),
-            x, y
-        );
+        glUniform2f(glGetUniformLocation(shader, "position"), x, y);
 
-        glUniform2f(
-            glGetUniformLocation(shader, "size"),
-            width, height
-        );
+        glUniform2f(glGetUniformLocation(shader, "size"), width, height);
 
         glActiveTexture(GL_TEXTURE0);
         glBindTexture(GL_TEXTURE_2D, texture);
 
-        glUniform1i(
-            glGetUniformLocation(shader, "imageTexture"),
-            0
-        );
+        glUniform1i(glGetUniformLocation(shader, "imageTexture"), 0);
 
         glBindVertexArray(VAO);
 

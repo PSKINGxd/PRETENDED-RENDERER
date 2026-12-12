@@ -31,7 +31,7 @@ void msgBoxA(LPCSTR msg, UINT Type = MB_ICONERROR){
 
 void FuncDirCreate(std::string path){
     std::error_code path1;
-    std::filesystem::create_directories(path);
+    std::filesystem::create_directories(path, path1);
     if(path1){
         msgBoxA("File System Failed!\n Can't Create any Folder");
         return;

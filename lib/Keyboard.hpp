@@ -3,9 +3,9 @@
 #include <GLFW/glfw3.h>
 #include "src/helper.hpp"
 
-float red = PS::color.r;
-float green = PS::color.g;
-float blue = PS::color.b;
+float& red = PS::color.r;
+float& green = PS::color.g;
+float& blue = PS::color.b;
 
 void FuncKeyEvents(GLFWwindow* window){
     if(glfwGetKey(window, GLFW_KEY_W) == GLFW_PRESS){
