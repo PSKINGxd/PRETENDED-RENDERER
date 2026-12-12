@@ -12,6 +12,7 @@ namespace PS{
         inline static std::string NAME = "PRETENDED RENDERER"; // Renderer Name
         inline static int WIDTH = 800; /* Screen Dimenstions: Width */
         inline static int HEIGHT = 600;/* Screen Dimenstions: Height*/
+        inline static int SET = 0; /* (In Development)Set Window Fullscreen, Windowed or Minimize status */
 
         static void FuncFrameBuffer(GLFWwindow* window, Image &image){ // Image Resizer Framebuffer
             int winW, winH;

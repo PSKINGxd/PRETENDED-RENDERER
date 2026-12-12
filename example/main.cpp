@@ -1,4 +1,5 @@
 #include "PSRenderer_API.h"
+#include "lib/Image.h" // for Image Class to load image in window
 
 int main(){
     PS::INIT::Start(); // Initialize all GLFW & GLEW
@@ -13,7 +14,7 @@ int main(){
         glClear(GL_COLOR_BUFFER_BIT); // Clear Screen
 
         PS::WINDOW::FuncFrameBuffer(window, photo); // Set Image Correctly even after the
-                                                    // screen resizes
+                                                    // screen resizes(call this before drawing image)
         photo.draw(0, 0); // Draw the Image on the Screen
 
         glfwSwapBuffers(window);

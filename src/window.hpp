@@ -16,6 +16,7 @@ std::string& WinName = PS::WINDOW::NAME;
 int& WIDTH = PS::WINDOW::WIDTH;
 int& HEIGHT = PS::WINDOW::HEIGHT;
 const char*& iconPath = PS::WINDOW::ICONPATH;
+int& SETWIN = PS::WINDOW::SET;
 
 namespace PS{
     class INIT : public PSInit{
@@ -32,6 +33,11 @@ namespace PS{
             std::ofstream hisen("PSLOG/renderer.log");
             hisen << std::unitbuf;
 
+            // -- register error -- 
+            glfwSetErrorCallback([](int error, const char* description) {
+                std::cout << "GLFW Error: " << description << std::endl;
+            });
+
             // -- glfw --
             if(!glfwInit()){
                 PSLOG::error(hisen, "GLFW Failed");
@@ -39,6 +45,10 @@ namespace PS{
                 return -1;
             }
             PSLOG::start(hisen, "GLFW Passed");
+
+            // -- Legacy OpenGL 2.1 --
+            glfwWindowHint(GLFW_CONTEXT_VERSION_MAJOR, 2);
+            glfwWindowHint(GLFW_CONTEXT_VERSION_MINOR, 1);
 
             // -- window -- 
             window = glfwCreateWindow(WIDTH, HEIGHT, WinName.c_str(), NULL, NULL);

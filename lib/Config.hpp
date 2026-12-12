@@ -10,7 +10,7 @@
 
 namespace PS::CONFIG
 {
-    const std::string FilePath = "TaskTempurary.psxv";
+    const std::string FilePath = "task.txt";
 
     inline bool LoadOrCreate()
     {

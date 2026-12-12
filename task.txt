@@ -1,0 +1,3 @@
+WindowName=PRETENDED RENDERER
+WindowWidth=800
+WindowHeight=600
