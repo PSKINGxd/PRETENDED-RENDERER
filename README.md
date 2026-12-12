@@ -1,2 +1,2 @@
 # PRETENDED RENDERER
-- An Open Source MPL-2.0 Licensed Renderer API
+- An Open Source MIT Licensed Renderer API which handles the back to make things easier
