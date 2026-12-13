@@ -9,4 +9,3 @@
 #include "lib/Keyboard.hpp"
 #include "lib/FPS_Title.hpp"
 #include "lib/initializer.hpp"
-#include "lib/drawing.hpp"
